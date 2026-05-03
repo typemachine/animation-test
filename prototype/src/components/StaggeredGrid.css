@@ -1,0 +1,25 @@
+.staggered-grid-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.staggered-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  gap: 10px;
+  width: 400px;
+  height: 400px;
+}
+
+.staggered-cell {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+.staggered-origin {
+  background-color: #ff0088;
+}

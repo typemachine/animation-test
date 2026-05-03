@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+.mcp.json
+dist/
+out/
+.next/
+build/
+.env
+.env.local
+.env.*.local
+
+# Subprojects with their own git history — track separately
+personal-site/

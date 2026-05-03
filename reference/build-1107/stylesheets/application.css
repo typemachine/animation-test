@@ -1,0 +1,654 @@
+@font-face {
+  font-family: 'Gibson SemiBold';
+  src: url("../fonts/gibson-semibold.eot");
+  src: url("../fonts/gibson-semibold.eot?#iefix") format("embedded-opentype"), url("../fonts/gibson-semibold.woff") format("woff"), url("../fonts/gibson-semibold.ttf") format("truetype"), url("../fonts/gibson-semibold.svg#ywftsvg") format("svg");
+  font-weight: normal;
+  font-style: normal; }
+
+@font-face {
+  font-family: 'Gibson';
+  src: url("../fonts/gibson.eot");
+  src: url("../fonts/gibson.eot?#iefix") format("embedded-opentype"), url("../fonts/gibson.woff") format("woff"), url("../fonts/gibson.ttf") format("truetype"), url("../fonts/gibson.svg#ywftsvg") format("svg");
+  font-weight: normal;
+  font-style: normal; }
+
+/* line 6, _general.scss */
+html {
+  background-color: #f25c69; }
+
+/* line 11, _general.scss */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0; }
+
+h1 { font: 3em/1em 'Gibson SemiBold', Helvetica, Arial; margin: 16px 0 0; padding: 0; }
+
+/* line 18, _general.scss */
+ul, ol {
+  margin: 0;
+  padding: 0; }
+
+/* line 23, _general.scss */
+a {
+  color: #3e3e3e; }
+  /* line 25, _general.scss */
+  a:hover {
+    color: #00caa2; }
+
+/* line 36, _general.scss */
+.action {
+  display: block; }
+
+/* line 41, _general.scss */
+.header {
+  height: 80px;
+  background-color: #ffffff;
+  overflow: hidden;
+  padding-left: 120px; }
+
+/* line 48, _general.scss */
+.full-experience {
+  margin-right: 30px; }
+
+/* line 55, _general.scss */
+.tilemachine .tiling-images {
+  overflow: hidden; }
+  /* line 58, _general.scss */
+  .tilemachine .tiling-images .row {
+    overflow: hidden; }
+  /* line 62, _general.scss */
+  .tilemachine .tiling-images img {
+    display: block;
+    cursor: pointer; }
+/* line 69, _general.scss */
+.tilemachine .image-box {
+  float: left;
+  margin: 0; }
+
+/* line 81, _general.scss */
+.menu-block, .logotype {
+  float: left; }
+
+/* line 86, _general.scss */
+.logotype {
+  background: url(../images/global/logotype.png) 0 0 no-repeat;
+  margin: 20px 30px 0 0;
+  text-indent: -9999px;
+  width: 115px;
+  height: 20px;
+  padding-top: 20px;
+  /*&:hover { background-position: 0 -87px; }*/ }
+
+/* line 97, _general.scss */
+.menu-block {
+  overflow: hidden;
+  margin-top: 15px; }
+  /* line 101, _general.scss */
+  .menu-block .action-container {
+    list-style: none;
+    overflow: hidden;
+    float: left; }
+    /* line 106, _general.scss */
+    .menu-block .action-container li {
+      float: left; }
+  /* line 112, _general.scss */
+  .menu-block .action {
+    display: block;
+    background: url(../images/global/bg-sprites.png) 0px 0px no-repeat;
+    height: 48px;
+    width: 47px;
+    text-indent: -9999px; }
+
+/* line 121, _general.scss */
+.action.info {
+  background-position: -252px 8px; }
+  /* line 124, _general.scss */
+  .action.info:hover, .action.info.active {
+    background-position: -252px -59px; }
+
+/* line 129, _general.scss */
+.action.resize {
+  background-position: -64px 8px; }
+  /* line 131, _general.scss */
+  .action.resize:hover, .action.resize.active {
+    background-position: -64px -59px; }
+
+/* line 134, _general.scss */
+.action.refresh {
+  background-position: -189px 10px; }
+  /* line 136, _general.scss */
+  .action.refresh:hover, .action.refresh.active {
+    background-position: -189px -57px; }
+
+/* line 141, _general.scss */
+.action.toggle.round {
+  background-position: 0px 9px; }
+  /* line 143, _general.scss */
+  .action.toggle.round:hover {
+    background-position: 0px -59px; }
+/* line 146, _general.scss */
+.action.toggle.square {
+  background-position: 0px -125px; }
+  /* line 148, _general.scss */
+  .action.toggle.square:hover {
+    background-position: 0px -190px; }
+/* line 151, _general.scss */
+.action.toggle.mixed {
+  background-position: 0px -257px; }
+  /* line 153, _general.scss */
+  .action.toggle.mixed:hover {
+    background-position: 0px -321px; }
+
+/* line 160, _general.scss */
+.action.bg.play {
+  background-position: -126px 7px; }
+  /* line 162, _general.scss */
+  .action.bg.play:hover {
+    background-position: -126px -59px; }
+/* line 165, _general.scss */
+.action.bg.pause {
+  background-position: -126px -124px; }
+  /* line 167, _general.scss */
+  .action.bg.pause:hover {
+    background-position: -126px -190px; }
+
+/* line 171, _general.scss */
+.action.change-image {
+  background-position: -378px 5px; }
+  /* line 173, _general.scss */
+  .action.change-image:hover, .action.change-image.active {
+    background-position: -378px -59px; }
+
+/* line 176, _general.scss */
+.action.clear-image {
+  background-position: -378px -126px; }
+  /* line 178, _general.scss */
+  .action.clear-image:hover, .action.clear-image.active {
+    background-position: -378px -191px; }
+
+/* line 186, _general.scss */
+.loader-container {
+  width: 240px;
+  position: absolute;
+  z-index: 400;
+  top: 50%;
+  left: 50%;
+  margin-left: -120px; }
+
+/* line 195, _general.scss */
+.loader {
+  background-color: #FFFFFF;
+  float: left;
+  height: 80px;
+  width: 80px;
+  -webkit-animation-name: bounce_loader;
+  -webkit-animation-duration: 1.35s;
+  -webkit-animation-iteration-count: infinite;
+  -webkit-animation-direction: linear;
+  -moz-animation-name: bounce_loader;
+  -moz-animation-duration: 1.35s;
+  -moz-animation-iteration-count: infinite;
+  -moz-animation-direction: linear;
+  opacity: 0.3;
+  -o-animation-name: bounce_loader;
+  -o-animation-duration: 1.35s;
+  -o-animation-iteration-count: infinite;
+  -o-animation-direction: linear;
+  -ms-animation-name: bounce_loader;
+  -ms-animation-duration: 1.35s;
+  -ms-animation-iteration-count: infinite;
+  -ms-animation-direction: linear;
+  opacity: 0.3; }
+
+/* line 220, _general.scss */
+.step-1 {
+  -webkit-animation-delay: 0.27s;
+  -moz-animation-delay: 0.27s;
+  -o-animation-delay: 0.27s;
+  -ms-animation-delay: 0.27s; }
+
+/* line 227, _general.scss */
+.step-2 {
+  -webkit-animation-delay: 0.63s;
+  -moz-animation-delay: 0.63s;
+  -o-animation-delay: 0.63s;
+  -ms-animation-delay: 0.63s; }
+
+/* line 234, _general.scss */
+.step-3 {
+  -webkit-animation-delay: 0.8099999999999999s;
+  -moz-animation-delay: 0.8099999999999999s;
+  -o-animation-delay: 0.8099999999999999s;
+  -ms-animation-delay: 0.8099999999999999s; }
+
+@-webkit-keyframes bounce_loader {
+  /* line 243, _general.scss */
+  0% {
+    opacity: 0.3; }
+
+  /* line 244, _general.scss */
+  50% {
+    opacity: 1;
+    background-color: #ffffff; }
+
+  /* line 248, _general.scss */
+  100% {
+    opacity: 0.3; } }
+
+@-moz-keyframes bounce_loader {
+  /* line 254, _general.scss */
+  0% {
+    opacity: 0.3; }
+
+  /* line 255, _general.scss */
+  50% {
+    opacity: 1;
+    background-color: #ffffff; }
+
+  /* line 259, _general.scss */
+  100% {
+    opacity: 0.3; } }
+
+@-o-keyframes bounce_loader {
+  /* line 265, _general.scss */
+  0% {
+    opacity: 0.3; }
+
+  /* line 266, _general.scss */
+  50% {
+    opacity: 1;
+    background-color: #ffffff; }
+
+  /* line 270, _general.scss */
+  100% {
+    opacity: 0.3; } }
+
+@-ms-keyframes bounce_loader {
+  /* line 276, _general.scss */
+  0% {
+    opacity: 0.3; }
+
+  /* line 277, _general.scss */
+  50% {
+    opacity: 1;
+    background-color: #ffffff; }
+
+  /* line 281, _general.scss */
+  100% {
+    opacity: 0.3; } }
+
+/* line 290, _general.scss */
+.noscript-warning {
+  font-family: 'Gibson';
+  color: #fff;
+  background-color: #333;
+  padding: 50px;
+  font-size: 25px;
+  line-height: 30px;
+  font-weight: normal;
+  width: 50%;
+  margin: 0 auto; }
+
+/* line 6, _modaltip.scss */
+.modal {
+  display: none;
+  border: 8px solid #00caa2;
+  color: #3e3e3e; }
+  /* line 11, _modaltip.scss */
+  .modal .modal-header {
+    margin: 0;
+    padding: 0; }
+  /* line 16, _modaltip.scss */
+  .modal .modal-close {
+    display: block;
+    background: url(../images/global/modal-close.png) 3px 18px no-repeat;
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    text-indent: -9999px; }
+    /* line 25, _modaltip.scss */
+    .modal .modal-close:hover {
+      background-position: 3px -117px; }
+  /* line 30, _modaltip.scss */
+  .modal .modal-content {
+    padding: 55px;
+    font-size: 18px;
+    font-weight: normal;
+    font-family: 'Gibson', sans-serif;
+    line-height: 24px; }
+    /* line 38, _modaltip.scss */
+    .modal .modal-content h2 {
+      font-family: 'Gibson SemiBold'; }
+
+/* line 42, _modaltip.scss */
+.information {
+  width: 650px;
+  margin: -240px 0 0 -350px; }
+
+/* line 48, _modaltip.scss */
+.change-background label {
+  display: block;
+  font-size: 24px; }
+/* line 53, _modaltip.scss */
+.change-background p {
+  font-size: 22px; }
+/* line 57, _modaltip.scss */
+.change-background input {
+  border: 1px solid #7f7f7f;
+  padding: 15px;
+  width: 350px;
+  font-size: 14px;
+  color: #999; }
+/* line 65, _modaltip.scss */
+.change-background .action-changebg {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 15px 20px;
+  color: #fff;
+  text-decoration: none;
+  background-color: #7f7f7f; }
+  /* line 72, _modaltip.scss */
+  .change-background .action-changebg:hover {
+    background-color: #00caa2; }
+
+/* line 78, _modaltip.scss */
+.modal .error-notice {
+  display: none; }
+
+/* line 80, _modaltip.scss */
+.modal.error {
+  border-color: #ce0000; }
+  /* line 83, _modaltip.scss */
+  .modal.error .error-notice {
+    color: red; }
+
+/* line 90, _modaltip.scss */
+
+html.touch .tooltip {
+  display: none;
+}
+
+.tooltip {
+  font-family: 'Gibson Bold', Arial;
+  font-size: 13px;
+  border: none; }
+  /* line 95, _modaltip.scss */
+  .tooltip .tooltip-inner {
+    -webkit-box-shadow: #444444 0px 1px 3px;
+    -moz-box-shadow: #444444 0px 1px 3px;
+    box-shadow: #444444 0px 1px 3px;
+    background-color: #fff;
+    border: 1px solid #eee;
+    text-transform: uppercase;
+    padding: 8px 15px;
+    color: #7f7f7f;
+    font-weight: bold; }
+
+/*this seems brute force*/
+@media only screen and (min-width: 601px) {
+  /* line 1, responders/_960.scss */
+  .image-box {
+    float: left;
+    margin: 0;
+    -webkit-transition-property: opacity;
+    -moz-transition-property: opacity;
+    -o-transition-property: opacity;
+    transition-property: opacity;
+    -webkit-transition-duration: 1s;
+    -moz-transition-duration: 1s;
+    -o-transition-duration: 1s;
+    transition-duration: 1s; }
+
+  /* line 8, responders/_960.scss */
+  .image-box:hover {
+    opacity: 0.2; } }
+@media only screen and (max-width: 600px) {
+  /* line 1, responders/_600.scss */
+  .full-experience {
+    display: none; }
+
+  /* line 2, _mixins.scss */
+  .header {
+    margin: 0;
+    padding: 0;
+    height: 60px;
+    position: relative; }
+
+  /* line 9, _mixins.scss */
+  .logotype, .menu-block {
+    position: absolute; }
+
+  /* line 13, _mixins.scss */
+  .logotype {
+    margin: 0;
+    padding: 0;
+    height: 36px;
+    left: 15px;
+    top: 10px; }
+
+  /* line 21, _mixins.scss */
+  .menu-block {
+    margin-top: 0;
+    left: 150px;
+    top: 5px; }
+
+  /* line 30, _mixins.scss */
+  .modal {
+    margin: 0;
+    padding: 0;
+    top: 60px;
+    width: auto;
+    left: 0;
+    width: 96.59999%;
+    position: absolute; }
+    /* line 39, _mixins.scss */
+    .modal .modal-content {
+      padding: 15px; }
+    /* line 43, _mixins.scss */
+    .modal .modal-close {
+      top: 5px;
+      right: 5px; }
+
+  /* line 5, responders/_600.scss */
+  .menu-block {
+    left: auto;
+    right: 10px; } }
+@media only screen and (max-width: 480px) {
+  /* line 1, responders/_480.scss */
+
+  h1 { font-size: 3.5em; }
+
+  .full-experience {
+    display: none; }
+
+  /* line 5, responders/_480.scss */
+  .tilemachine {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 60px; }
+    /* line 10, responders/_480.scss */
+    .tilemachine img {
+      width: 100%;
+      height: auto; }
+
+  /* line 2, _mixins.scss */
+  .header {
+    margin: 0;
+    padding: 0;
+    height: 60px;
+    position: relative; }
+
+  /* line 9, _mixins.scss */
+  .logotype, .menu-block {
+    position: absolute; }
+
+  /* line 13, _mixins.scss */
+  .logotype {
+    margin: 0;
+    padding: 0;
+    height: 36px;
+    left: 15px;
+    top: 10px; }
+
+  /* line 21, _mixins.scss */
+  .menu-block {
+    margin-top: 0;
+    left: 150px;
+    top: 5px; }
+
+  /* line 30, _mixins.scss */
+  .modal {
+    margin: 0;
+    padding: 0;
+    top: 60px;
+    width: auto;
+    left: 0;
+    width: 96.59999%;
+    position: absolute; }
+    /* line 39, _mixins.scss */
+    .modal .modal-content {
+      padding: 15px; }
+    /* line 43, _mixins.scss */
+    .modal .modal-close {
+      top: 5px;
+      right: 5px; }
+
+  /* line 64, _mixins.scss */
+  .loader-container {
+    top: 30%; }
+
+  /* line 53, _mixins.scss */
+  .action.info:hover {
+    background-position: -252px 8px; }
+
+  /* line 54, _mixins.scss */
+  .action.resize:hover {
+    background-position: -64px 8px; }
+
+  /* line 55, _mixins.scss */
+  .action.refresh:hover {
+    background-position: -189px 10px; }
+
+  /* line 57, _mixins.scss */
+  .action.toggle.round:hover {
+    background-position: 0px 9px; }
+  /* line 58, _mixins.scss */
+  .action.toggle.square:hover {
+    background-position: 0px -125px; }
+  /* line 59, _mixins.scss */
+  .action.toggle.mixed:hover {
+    background-position: 0px -257px; } }
+@media only screen and (-webkit-min-device-pixel-ratio: 2) and (min-width: 320px), only screen and (min--moz-device-pixel-ratio: 2) and (min-width: 320px), only screen and (-o-min-device-pixel-ratio: 2 / 1) and (min-width: 320px), only screen and (min-device-pixel-ratio: 2) and (min-width: 320px), only screen and (min-resolution: 192dpi) and (min-width: 320px), only screen and (min-resolution: 2dppx) and (min-width: 320px) {
+  /* line 1, responders/_retina.scss */
+  .full-experience {
+    display: none; }
+
+  /* line 5, responders/_retina.scss */
+  .header {
+    height: 120px; }
+
+  /* line 9, responders/_retina.scss */
+  .tilemachine {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 120px; }
+
+  /* line 16, responders/_retina.scss */
+  .logotype, .menu-block {
+    position: absolute; }
+
+  /* line 20, responders/_retina.scss */
+  .logotype {
+    margin: 0;
+    padding: 0;
+    left: 35px;
+    top: 25px;
+    width: 100px;
+    height: 100px;
+    background: url(../images/global/logotype@2x.png) 0 0 no-repeat; }
+
+  /* line 30, responders/_retina.scss */
+  .menu-block {
+    margin-top: 0;
+    right: 20px;
+    left: auto;
+    top: 5px; }
+    /* line 35, responders/_retina.scss */
+    .menu-block .action {
+      width: 100px;
+      height: 80px;
+      margin-left: 10px;
+      display: block;
+      background-image: url(../images/global/bg-sprites@2x.png); }
+
+  /* line 44, responders/_retina.scss */
+  .action.info {
+    background-position: -500px -2px; }
+    /* line 46, responders/_retina.scss */
+    .action.info:hover {
+      background-position: -500px -2px; }
+
+  /* line 49, responders/_retina.scss */
+  .action.refresh {
+    background-position: -370px -1px; }
+    /* line 51, responders/_retina.scss */
+    .action.refresh:hover {
+      background-position: -370px -1px; }
+
+  /* line 54, responders/_retina.scss */
+  .action.resize {
+    background-position: -121px -3px; }
+    /* line 56, responders/_retina.scss */
+    .action.resize:hover {
+      background-position: -121px -3px; }
+
+  /* line 61, responders/_retina.scss */
+  .action.toggle.round {
+    background-position: 3px -4px; }
+    /* line 63, responders/_retina.scss */
+    .action.toggle.round:hover {
+      background-position: 3px -4px; }
+  /* line 66, responders/_retina.scss */
+  .action.toggle.square {
+    background-position: 3px -243px; }
+    /* line 68, responders/_retina.scss */
+    .action.toggle.square:hover {
+      background-position: 3px -243px; }
+  /* line 71, responders/_retina.scss */
+  .action.toggle.mixed {
+    background-position: 3px -506px; }
+    /* line 73, responders/_retina.scss */
+    .action.toggle.mixed:hover {
+      background-position: 3px -506px; }
+
+  /* line 78, responders/_retina.scss */
+  .modal {
+    width: 98.5%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    left: 0;
+    top: 120px; }
+    /* line 86, responders/_retina.scss */
+    .modal .modal-close {
+      display: block;
+      background: url(../images/global/modal-close@2x.png) 3px 18px no-repeat;
+      height: 100px;
+      width: 100px;
+      top: 30px;
+      right: 15px; }
+    /* line 95, responders/_retina.scss */
+    .modal .modal-content {
+      padding: 55px;
+      font-size: 30px;
+      font-weight: normal;
+      font-family: 'Gibson', sans-serif;
+      line-height: 35px; }
+      /* line 103, responders/_retina.scss */
+      .modal .modal-content h2 {
+        font-family: 'Gibson SemiBold'; } }
