@@ -76,7 +76,8 @@ function padNum(n) {
 
 function getTilePath(shapeMode, tileId) {
   const set = TILE_SETS[shapeMode]
-  return `/assets/tiles/${shapeMode}/${set.prefix}-${padNum(tileId)}.svg`
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+  return `${base}/assets/tiles/${shapeMode}/${set.prefix}-${padNum(tileId)}.svg`
 }
 
 function randomTileId(shapeMode, exclude) {

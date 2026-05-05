@@ -84,12 +84,9 @@ export default function ControlCard({
       <div style={{
         display: 'flex',
         alignItems: 'center',
-        justifyContent: 'space-between',
+        justifyContent: 'flex-end',
         marginBottom: minimized ? 0 : 16,
       }}>
-        <div style={{ fontWeight: 600, fontSize: 14, letterSpacing: '-0.01em' }}>
-          Reform Controls
-        </div>
         <button
           onClick={() => setMinimized(m => !m)}
           style={{
